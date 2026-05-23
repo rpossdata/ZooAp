@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcelNumber": "DZ-IMPORT-01",
+        "regionName": "Zachód"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [20.9400, 52.1520],
+            [20.9480, 52.1520],
+            [20.9480, 52.1580],
+            [20.9400, 52.1580],
+            [20.9400, 52.1520]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcelNumber": "DZ-IMPORT-02",
+        "regionName": "Centrum"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [20.9550, 52.1570],
+            [20.9630, 52.1570],
+            [20.9630, 52.1630],
+            [20.9550, 52.1630],
+            [20.9550, 52.1570]
+          ]
+        ]
+      }
+    }
+  ]
+}
